@@ -1,0 +1,6 @@
+User Query,Base Model,Fine-Tuned Model
+My payment failed twice but money was deducted from my bank account.,Billing_Issue,Billing_Issue
+How can I upgrade my monthly subscription plan to annual?,Subscription_Management,Subscription_Management
+"I entered the wrong shipping address 10 minutes ago, please fix it.",Order_Address_Change,Order_Address_Change
+Where can I download the GST invoice for last month's order?,Invoice_Request,Invoice_Request
+My app keeps crashing whenever I open the settings page.,Technical_Bug,Technical_Bug
